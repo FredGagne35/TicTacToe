@@ -1,9 +1,9 @@
-namespace Loupedeck.KeypadGamesPlugin
+namespace Loupedeck.TicTacToePlugin
 {
     using System;
 
     /// <summary>Universal plugin: the games work whatever application is in the foreground.</summary>
-    public class KeypadGamesApplication : ClientApplication
+    public class TicTacToeApplication : ClientApplication
     {
         protected override String GetProcessName() => "";
 

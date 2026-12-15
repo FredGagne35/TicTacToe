@@ -6,7 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <LangVersion>latest</LangVersion>
-    <RootNamespace>Loupedeck.KeypadGamesPlugin</RootNamespace>
+    <RootNamespace>Loupedeck.TicTacToePlugin</RootNamespace>
 
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
@@ -24,14 +24,19 @@
     <BaseOutputPath>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\bin\'))</BaseOutputPath>
     <OutputPath>$(BaseOutputPath)$(Configuration)\bin\</OutputPath>
 
-    <PluginShortName>KeypadGames</PluginShortName>
+    <PluginShortName>TicTacToe</PluginShortName>
 
     <!-- Assembly information (DLL properties). Keep the version in sync with LoupedeckPackage.yaml. -->
-    <Product>Keypad Games</Product>
+    <Product>Tic-Tac-Toe</Product>
     <Authors>FGagne</Authors>
     <Company>FGagne</Company>
     <Copyright>Copyright © 2026 FGagne. All rights reserved.</Copyright>
     <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <!-- Release: reproducible build, no local paths in the DLL and PDB. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
   </PropertyGroup>
 
   <!-- Debug only: project folder, used by DevTools to export tile previews. -->

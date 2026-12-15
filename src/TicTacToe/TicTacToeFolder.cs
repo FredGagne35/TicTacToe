@@ -1,4 +1,4 @@
-namespace Loupedeck.KeypadGamesPlugin
+namespace Loupedeck.TicTacToePlugin
 {
     using System;
     using System.Collections.Generic;
@@ -43,7 +43,7 @@ namespace Loupedeck.KeypadGamesPlugin
 
         public override Boolean Load()
         {
-            this._game = ((KeypadGamesPlugin)this.Plugin).TicTacToe;
+            this._game = ((TicTacToePlugin)this.Plugin).TicTacToe;
             this._game.Changed += this.OnGameChanged;
             return true;
         }

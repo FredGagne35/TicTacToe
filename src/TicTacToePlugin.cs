@@ -1,14 +1,14 @@
-namespace Loupedeck.KeypadGamesPlugin
+namespace Loupedeck.TicTacToePlugin
 {
     using System;
 
     /// <summary>
-    /// Keypad Games: small games played directly on the display keys of the device.
-    /// The first game is tic-tac-toe against the computer, on a page of 9 keys.
+    /// Tic-Tac-Toe: play against the computer directly on the display keys of the device,
+    /// on a page of 9 keys opened from a single action.
     /// </summary>
-    public class KeypadGamesPlugin : Plugin
+    public class TicTacToePlugin : Plugin
     {
-        public KeypadGamesPlugin()
+        public TicTacToePlugin()
         {
             PluginLog.Init(this.Log);
             this._ticTacToe = new Lazy<TicTacToeGame>(() => new TicTacToeGame(new PluginSettingsStore(this)));

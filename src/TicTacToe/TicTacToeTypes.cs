@@ -1,4 +1,4 @@
-namespace Loupedeck.KeypadGamesPlugin
+namespace Loupedeck.TicTacToePlugin
 {
     /// <summary>Content of a cell. The player has X, the computer has O.</summary>
     public enum Mark

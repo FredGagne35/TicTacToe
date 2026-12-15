@@ -1,5 +1,5 @@
 #if DEBUG
-namespace Loupedeck.KeypadGamesPlugin
+namespace Loupedeck.TicTacToePlugin
 {
     using System;
     using System.IO;

@@ -1,4 +1,4 @@
-﻿namespace Loupedeck.KeypadGamesPlugin
+﻿namespace Loupedeck.TicTacToePlugin
 {
     using System;
 

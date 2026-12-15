@@ -1,4 +1,4 @@
-namespace Loupedeck.KeypadGamesPlugin
+namespace Loupedeck.TicTacToePlugin
 {
     /// <summary>
     /// Keys of the game menu. The value of each item is its key, in reading order:

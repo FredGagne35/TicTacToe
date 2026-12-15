@@ -1,19 +1,16 @@
-# Keypad Games
+# Tic-Tac-Toe
 
-Small games played directly on the display keys of the Logitech MX Creative Keypad (Logi Actions SDK).
+Tic-Tac-Toe against the computer, played directly on the display keys of the Logitech MX Creative Keypad
+(Logi Actions SDK plugin). You are **X** (cyan), the computer is **O** (orange).
 
-## Tic-Tac-Toe
+## Setup in Logi Options+
 
-Play against the computer: you are **X** (cyan), the computer is **O** (orange).
+Install the plugin from the Logi Marketplace, or download `TicTacToe.lplug4` from the
+[latest release](https://github.com/FredGagne35/TicTacToe/releases/latest) and double-click it.
 
-### Setup in Logi Options+
+From the **Tic-Tac-Toe** actions, drop **Tic-Tac-Toe** on any key. That single key is the whole game.
 
-Install the plugin from the Logi Marketplace, or download `KeypadGames.lplug4` from the
-[latest release](https://github.com/FredGagne35/KeypadGames/releases/latest) and double-click it.
-
-From the **Keypad Games** actions, drop **Tic-Tac-Toe** on any key. That single key is the whole game.
-
-### Menu
+## Menu
 
 Pressing the key opens the menu on the 9 keys:
 
@@ -29,7 +26,7 @@ Pressing the key opens the menu on the 9 keys:
 - **Reset score** turns red after a first press; press it again within 3 seconds to confirm.
 - Difficulty, first player and score are kept between sessions.
 
-### Playing
+## Playing
 
 - Press an empty cell to play. The computer answers after a short pause; its last move has a lighter background.
 - When the game ends, the winning line turns green (you won) or red (you lost); a draw dims the whole board.
@@ -51,8 +48,8 @@ Requirements: .NET 10 SDK, Logi Options+ with the Logi Plugin Service, LogiPlugi
 cd src
 dotnet build                      # Debug build, linked into the plugin service and reloaded
 dotnet build -c Release           # Release build
-logiplugintool pack ..\bin\Release ..\KeypadGames.lplug4
-logiplugintool verify ..\KeypadGames.lplug4
+logiplugintool pack ..\bin\Release ..\TicTacToe.lplug4
+logiplugintool verify ..\TicTacToe.lplug4
 ```
 
 Debug builds only: create an empty file named `dump-icons` at the repository root, rebuild,
@@ -62,7 +59,7 @@ and every tile is exported as PNG into `icons\` (including the 256×256 plugin i
 
 | Path | Content |
 |---|---|
-| `src/KeypadGamesPlugin.cs` | Plugin entry point; owns the game instances |
+| `src/TicTacToePlugin.cs` | Plugin entry point; owns the game |
 | `src/TicTacToe/TicTacToeGame.cs` | Game state, turns, score (thread-safe) |
 | `src/TicTacToe/TicTacToeAi.cs` | Rules and computer opponent (pure functions) |
 | `src/TicTacToe/TicTacToeTiles.cs` | Tile drawing (no text, so nothing to translate) |

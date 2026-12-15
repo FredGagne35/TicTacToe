@@ -398,7 +398,7 @@ FodyWeavers.xsd
 *.sln.iml
 
 .DS_Store
-# Keypad Games: dev tile previews and packages
+# Tic-Tac-Toe: dev tile previews and packages
 /icons/
 /dump-icons
 *.lplug4

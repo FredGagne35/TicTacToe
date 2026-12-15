@@ -6,16 +6,16 @@
 type: plugin4
 
 # Name that identifies the plugin (must not end with "Plugin").
-name: KeypadGames
+name: TicTacToe
 
 # Plugin name that is shown to the user.
-displayName: Keypad Games
+displayName: Tic-Tac-Toe
 
 # Short description of the plugin.
 description: Tic-tac-toe against the computer, right on your keypad. One key opens the whole game - a menu and a 3x3 board - with three difficulty levels and a score that is kept between sessions.
 
 # Name of the plugin library file.
-pluginFileName: KeypadGamesPlugin.dll
+pluginFileName: TicTacToePlugin.dll
 
 # Plugin version.
 version: 1.0.0
@@ -50,5 +50,5 @@ license: MIT
 licenseUrl: https://opensource.org/licenses/MIT
 
 # Public pages for support (bug reports) and for the plugin.
-supportPageUrl: https://github.com/FredGagne35/KeypadGames/issues
-homePageUrl: https://github.com/FredGagne35/KeypadGames
+supportPageUrl: https://github.com/FredGagne35/TicTacToe/issues
+homePageUrl: https://github.com/FredGagne35/TicTacToe
