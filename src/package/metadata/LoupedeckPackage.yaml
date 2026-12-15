@@ -1,0 +1,54 @@
+# ==================================================================================================
+# GENERAL SETTINGS
+# ==================================================================================================
+
+# Package type. Must be plugin4 for plugins.
+type: plugin4
+
+# Name that identifies the plugin (must not end with "Plugin").
+name: KeypadGames
+
+# Plugin name that is shown to the user.
+displayName: Keypad Games
+
+# Short description of the plugin.
+description: Tic-tac-toe against the computer, right on your keypad. One key opens the whole game - a menu and a 3x3 board - with three difficulty levels and a score that is kept between sessions.
+
+# Name of the plugin library file.
+pluginFileName: KeypadGamesPlugin.dll
+
+# Plugin version.
+version: 1.0.0
+
+# Author of the plugin. The author can be a company or an individual developer.
+author: FGagne
+
+# Copyright information.
+copyright: Copyright © 2026 FGagne. All rights reserved.
+
+
+# ==================================================================================================
+# PLUGIN PROPERTIES
+# ==================================================================================================
+
+# Location of plugin files on Windows (relative to the plugin base directory).
+pluginFolderWin: bin
+
+# List of devices the plugin is optimized for.
+supportedDevices:
+    - LoupedeckCtFamily
+
+# Minimum Logi Plugin Service version supported by the plugin.
+minimumLoupedeckVersion: 6.0
+
+
+# ==================================================================================================
+# MARKETPLACE SETTINGS
+# ==================================================================================================
+
+license: MIT
+licenseUrl: https://opensource.org/licenses/MIT
+
+# Public pages for support (bug reports) and for the plugin.
+supportPageUrl: https://github.com/FredGagne35/KeypadGames/issues
+homePageUrl: https://github.com/FredGagne35/KeypadGames
