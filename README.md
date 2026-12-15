@@ -3,6 +3,10 @@
 Tic-Tac-Toe against the computer, played directly on the display keys of the Logitech MX Creative Keypad
 (Logi Actions SDK plugin). You are **X** (cyan), the computer is **O** (orange).
 
+<p align="center"><img src="docs/images/menu.png" width="250" alt="Menu"> &nbsp; <img src="docs/images/board-won.png" width="250" alt="A won game"></p>
+
+**User manual:** [English](docs/USER_MANUAL.md) · [Français](docs/MANUEL_UTILISATEUR.md)
+
 ## Setup in Logi Options+
 
 Install the plugin from the Logi Marketplace, or download `TicTacToe.lplug4` from the
