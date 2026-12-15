@@ -58,6 +58,7 @@ logiplugintool verify ..\TicTacToe.lplug4
 
 Debug builds only: create an empty file named `dump-icons` at the repository root, rebuild,
 and every tile is exported as PNG into `icons\` (including the 256×256 plugin icon).
+Then run `tools\Build-DocImages.ps1` to rebuild the user manual pictures in `docs\images\`.
 
 ### Layout
 
@@ -69,6 +70,8 @@ and every tile is exported as PNG into `icons\` (including the 256×256 plugin i
 | `src/TicTacToe/TicTacToeTiles.cs` | Tile drawing (no text, so nothing to translate) |
 | `src/TicTacToe/TicTacToeFolder.cs` | The game key: menu and board screens |
 | `src/package/localization/` | Action name translations (XLIFF) |
+| `docs/` | User manual (English and French) and its pictures |
+| `tools/Build-DocImages.ps1` | Builds the manual pictures from the exported tiles |
 
 ## License
 
